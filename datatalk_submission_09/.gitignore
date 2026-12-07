@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (77 MB, downloaded from the URL in asset_manifest.json)
+*.onnx.data
+
+# macOS
+.DS_Store
